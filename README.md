@@ -2,7 +2,7 @@
 
 → [ismetozkan.com](https://ismetozkan.com) · [LinkedIn](https://www.linkedin.com/in/ismetozkan/)
 
-<sub>The banner mirrors the site, now built with Laravel for Go: a filament field with signals running through it, a live spark, and the menu drawn as an oscilloscope trace.</sub>
+<sub>The banner mirrors the site, now built with Laravel for Go</sub>
 
 ### $ cat toolkit
 
