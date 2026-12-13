@@ -2,12 +2,14 @@
 
 → [ismetozkan.com](https://ismetozkan.com) · [LinkedIn](https://www.linkedin.com/in/ismetozkan/)
 
+<sub>The banner mirrors the site, now built with Laravel for Go: a filament field with signals running through it, a live spark, and the menu drawn as an oscilloscope trace.</sub>
+
 ### $ cat toolkit
 
 | | |
 |---|---|
-| **Languages** | PHP · JavaScript · TypeScript · HTML · CSS / SCSS |
-| **Frameworks** | Laravel · WordPress · WooCommerce · Svelte |
+| **Languages** | PHP · Go · JavaScript · TypeScript · HTML · CSS / SCSS |
+| **Frameworks** | Laravel · Laravel for Go · WordPress · WooCommerce · Svelte |
 | **AI** | Claude Code · Codex · OpenCode · Cursor · Grok Bot · OpenAI & Gemini APIs · MCP integrations · AI tooling & automation |
 | **Frontend** | Tailwind CSS · Bootstrap · Twig · Blade · WCAG |
 | **Backend & data** | REST APIs · OOP · MySQL · Relational databases · Redis · Queues & Cron · PHPUnit / Pest |
